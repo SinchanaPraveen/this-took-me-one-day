@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+logs/
+taxi_db/taxi_db/target/
+taxi_db/taxi_db/dbt_packages/
